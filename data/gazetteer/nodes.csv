@@ -66,6 +66,7 @@ TAPACHULA,tapachula,Chiapas,14.9056,-92.2634,municipio_seat
 Tuxtla Gutiérrez,tuxtla gutierrez,Chiapas,16.7516,-93.1026,municipio_seat
 VENUSTIANO CARRANZA,venustiano carranza,Chiapas,16.7569,-93.1292,state_centroid
 Villa Comaltitlán,villa comaltitlan,Chiapas,16.7569,-93.1292,state_centroid
+Villaflores,villaflores,Chiapas,16.7569,-93.1292,state_centroid
 Ahumada,ahumada,Chihuahua,28.633,-106.0691,state_centroid
 Allende,allende,Chihuahua,28.633,-106.0691,state_centroid
 Aquiles Serdán,aquiles serdan,Chihuahua,28.633,-106.0691,state_centroid
@@ -130,6 +131,7 @@ Venustiano Carranza,venustiano carranza,Ciudad de México,19.4326,-99.1332,state
 Acuña,acuna,Coahuila,29.3232,-100.9522,municipio_seat
 Ag. Ramos Arzipe,ag ramos arzipe,Coahuila,27.0587,-101.7068,state_centroid
 Arteaga,arteaga,Coahuila,27.0587,-101.7068,state_centroid
+Candela,candela,Coahuila,27.0587,-101.7068,state_centroid
 Castaños,castanos,Coahuila,27.0587,-101.7068,state_centroid
 Cd. Acuña,cd acuna,Coahuila,27.0587,-101.7068,state_centroid
 Cd. Frontera,cd frontera,Coahuila,27.0587,-101.7068,state_centroid
@@ -364,6 +366,7 @@ ZAPOTILTIC,zapotiltic,Jalisco,20.6595,-103.3494,state_centroid
 Zapotlán El Grande,zapotlan el grande,Jalisco,20.6595,-103.3494,state_centroid
 Zapotlanejo,zapotlanejo,Jalisco,20.6595,-103.3494,state_centroid
 Zocoalco De Torres,zocoalco de torres,Jalisco,20.6595,-103.3494,state_centroid
+Buenavista,buenavista,Michoacán,19.5665,-101.7068,state_centroid
 Ciudad Hidalgo,ciudad hidalgo,Michoacán,19.5665,-101.7068,state_centroid
 Contepec,contepec,Michoacán,19.5665,-101.7068,state_centroid
 EPITACIO HUERTA,epitacio huerta,Michoacán,19.5665,-101.7068,state_centroid
@@ -375,6 +378,8 @@ Lazaro Cardenas,lazaro cardenas,Michoacán,17.9583,-102.192,municipio_seat
 Mexico,mexico,Michoacán,19.5665,-101.7068,state_centroid
 Morelia,morelia,Michoacán,19.706,-101.195,municipio_seat
 Panindicuaro,panindicuaro,Michoacán,19.5665,-101.7068,state_centroid
+Tacámbaro,tacambaro,Michoacán,19.5665,-101.7068,state_centroid
+Tangancícuaro,tangancicuaro,Michoacán,19.5665,-101.7068,state_centroid
 Tarimbaro,tarimbaro,Michoacán,19.5665,-101.7068,state_centroid
 Uruapan,uruapan,Michoacán,19.5665,-101.7068,state_centroid
 Zacapu,zacapu,Michoacán,19.5665,-101.7068,state_centroid
@@ -534,6 +539,7 @@ Zuazua,zuazua,Nuevo León,25.9,-100.11,municipio_seat
 Asunción Ixtaltepec,asuncion ixtaltepec,Oaxaca,17.0732,-96.7266,state_centroid
 Ciudad Ixtepec,ciudad ixtepec,Oaxaca,17.0732,-96.7266,state_centroid
 Del Barrio,del barrio,Oaxaca,17.0732,-96.7266,state_centroid
+El Espinal,el espinal,Oaxaca,17.0732,-96.7266,state_centroid
 Ixtaltepec,ixtaltepec,Oaxaca,17.0732,-96.7266,state_centroid
 Ixtepec,ixtepec,Oaxaca,17.0732,-96.7266,state_centroid
 Juchitán De Zaragoza,juchitan de zaragoza,Oaxaca,17.0732,-96.7266,state_centroid
@@ -596,6 +602,7 @@ Tehuacán,tehuacan,Puebla,19.0414,-98.2063,state_centroid
 TEPANCO DE LOPEZ,tepanco de lopez,Puebla,19.0414,-98.2063,state_centroid
 Tepeaca,tepeaca,Puebla,19.0414,-98.2063,state_centroid
 Tepeyahualco,tepeyahualco,Puebla,19.488,-97.496,municipio_seat
+Tepeyahualco De Cuauhtémoc,tepeyahualco de cuauhtemoc,Puebla,19.0414,-98.2063,state_centroid
 Teziutlán,teziutlan,Puebla,19.0414,-98.2063,state_centroid
 TLACHICHUCA,tlachichuca,Puebla,19.0414,-98.2063,state_centroid
 TLATLAUQUITEPEC,tlatlauquitepec,Puebla,19.0414,-98.2063,state_centroid
@@ -765,6 +772,7 @@ Centro Tabasco,centro tabasco,Tabasco,17.8409,-92.6189,state_centroid
 COMALCALCO,comalcalco,Tabasco,17.8409,-92.6189,state_centroid
 Cunduacán,cunduacan,Tabasco,17.8409,-92.6189,state_centroid
 Huimanguillo,huimanguillo,Tabasco,17.8409,-92.6189,state_centroid
+Jalapa,jalapa,Tabasco,17.8409,-92.6189,state_centroid
 Macuspana,macuspana,Tabasco,17.8409,-92.6189,state_centroid
 Municipio Del Centro,municipio del centro,Tabasco,17.8409,-92.6189,state_centroid
 Paraiso,paraiso,Tabasco,17.8409,-92.6189,state_centroid
@@ -835,6 +843,7 @@ Xicohtzinco,xicohtzinco,Tlaxcala,19.3182,-98.2375,state_centroid
 Yauhquemehcan,yauhquemehcan,Tlaxcala,19.3182,-98.2375,state_centroid
 Zitlaltepec De Trinidad Sanchez,zitlaltepec de trinidad sanchez,Tlaxcala,19.3182,-98.2375,state_centroid
 Acayucan,acayucan,Veracruz,19.1738,-96.1342,state_centroid
+Agua Dulce,agua dulce,Veracruz,19.1738,-96.1342,state_centroid
 ÁLAMO TEMAPACHE,alamo temapache,Veracruz,19.1738,-96.1342,state_centroid
 Alvarado,alvarado,Veracruz,19.1738,-96.1342,state_centroid
 AMATLAN DE LOS REYES,amatlan de los reyes,Veracruz,19.1738,-96.1342,state_centroid
@@ -882,6 +891,7 @@ Río Blanco,rio blanco,Veracruz,18.83,-97.156,municipio_seat
 SAN JUAN EVANGELISTA,san juan evangelista,Veracruz,19.1738,-96.1342,state_centroid
 SAYULA DE ALEMÁN,sayula de aleman,Veracruz,19.1738,-96.1342,state_centroid
 SOLEDAD DE DOBLADO,soledad de doblado,Veracruz,19.1738,-96.1342,state_centroid
+Tantoyuca,tantoyuca,Veracruz,19.1738,-96.1342,state_centroid
 Tatatila,tatatila,Veracruz,19.1738,-96.1342,state_centroid
 Tejeria,tejeria,Veracruz,19.1738,-96.1342,state_centroid
 Texistepec,texistepec,Veracruz,19.1738,-96.1342,state_centroid
